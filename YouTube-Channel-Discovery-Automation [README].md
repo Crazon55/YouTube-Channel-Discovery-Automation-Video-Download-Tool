@@ -41,7 +41,7 @@ Before setting up this workflow, ensure you have:
 ### 2. Configure API Credentials
 
 #### YouTube API Key
-1. Replace `AIzaSyCj1HttdqyqPq1bgAivbEsh4DJWmQT9oZI` in all HTTP Request nodes with your API key
+1. Replace `YOUR_YOUTUBE_API_KEY` in all HTTP Request nodes with your API key
 2. Nodes to update:
    - `channel stats1`
    - `Get Last 5 Videos`

@@ -31,7 +31,7 @@
             },
             {
               "name": "key",
-              "value": "AIzaSyCmXZZrdROS9dUZi-a_pU3PdnD-n6d1aIs"
+              "value": "YOUR_YOUTUBE_API_KEY"
             }
           ]
         },
@@ -93,7 +93,7 @@
             },
             {
               "name": "key",
-              "value": "AIzaSyCmXZZrdROS9dUZi-a_pU3PdnD-n6d1aIs"
+              "value": "YOUR_YOUTUBE_API_KEY"
             }
           ]
         },
@@ -151,7 +151,7 @@
             },
             {
               "name": "key",
-              "value": "AIzaSyCmXZZrdROS9dUZi-a_pU3PdnD-n6d1aIs"
+              "value": "YOUR_YOUTUBE_API_KEY"
             }
           ]
         },
@@ -643,7 +643,7 @@
             },
             {
               "name": "key",
-              "value": "AIzaSyCmXZZrdROS9dUZi-a_pU3PdnD-n6d1aIs"
+              "value": "YOUR_YOUTUBE_API_KEY"
             }
           ]
         },
